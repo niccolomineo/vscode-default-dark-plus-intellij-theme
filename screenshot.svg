@@ -71,7 +71,7 @@
     <rect x="270" y="238" width="821" height="18" fill="#282828"/>
 
     <!-- line numbers -->
-    <g font-size="12.5" fill="#6e7681" text-anchor="end">
+    <g font-size="12.5" fill="#858585" text-anchor="end">
       <text x="322" y="88">1</text>
       <text x="322" y="106">2</text>
       <text x="322" y="124">3</text>
@@ -81,7 +81,7 @@
       <text x="322" y="196">7</text>
       <text x="322" y="214">8</text>
       <text x="322" y="232">9</text>
-      <text x="322" y="250">10</text>
+      <text x="322" y="250" fill="#C6C6C6">10</text>
       <text x="322" y="268">11</text>
       <text x="322" y="286">12</text>
       <text x="322" y="304">13</text>
@@ -95,16 +95,16 @@
     <g font-size="12.5" xml:space="preserve">
       <text x="340" y="88"><tspan fill="#808080"># Article model — Darcula syntax preview</tspan></text>
       <text x="340" y="124"><tspan fill="#CC7832" font-weight="bold">from</tspan><tspan fill="#BEBEBE"> django.db </tspan><tspan fill="#CC7832" font-weight="bold">import</tspan><tspan fill="#BEBEBE"> models</tspan></text>
-      <text x="340" y="160"><tspan fill="#CC7832" font-weight="bold">class</tspan><tspan fill="#BEBEBE"> </tspan><tspan fill="#4EC9B0">Article</tspan><tspan fill="#BEBEBE">(</tspan><tspan fill="#9476A5">models.Model</tspan><tspan fill="#BEBEBE">):</tspan></text>
-      <text x="370" y="178"><tspan fill="#BEBEBE">title = models.</tspan><tspan fill="#4EC9B0">CharField</tspan><tspan fill="#BEBEBE">(max_length=</tspan><tspan fill="#6897BB">200</tspan><tspan fill="#BEBEBE">)</tspan></text>
+      <text x="340" y="160"><tspan fill="#CC7832" font-weight="bold">class</tspan><tspan fill="#BEBEBE"> </tspan><tspan fill="#FFC66D">Article</tspan><tspan fill="#BEBEBE">(</tspan><tspan fill="#987BA8">models</tspan><tspan fill="#BEBEBE">.</tspan><tspan fill="#987BA8">Model</tspan><tspan fill="#BEBEBE">):</tspan></text>
+      <text x="370" y="178"><tspan fill="#BEBEBE">title = models.</tspan><tspan fill="#FFC66D">CharField</tspan><tspan fill="#BEBEBE">(max_length=</tspan><tspan fill="#6897BB">200</tspan><tspan fill="#BEBEBE">)</tspan></text>
       <text x="370" y="196"><tspan fill="#BEBEBE">views = </tspan><tspan fill="#6897BB">0</tspan></text>
-      <text x="370" y="232"><tspan fill="#CC7832" font-weight="bold">def</tspan><tspan fill="#BEBEBE"> </tspan><tspan fill="#FFC66D">publish</tspan><tspan fill="#BEBEBE">(</tspan><tspan fill="#9476A5">self</tspan><tspan fill="#BEBEBE">, editor):</tspan></text>
-      <text x="400" y="250"><tspan fill="#9476A5">self</tspan><tspan fill="#BEBEBE">.status = </tspan><tspan fill="#639250">"published"</tspan></text>
-      <text x="400" y="268"><tspan fill="#CC7832" font-weight="bold">return</tspan><tspan fill="#BEBEBE"> </tspan><tspan fill="#FFC66D">len</tspan><tspan fill="#BEBEBE">(</tspan><tspan fill="#9476A5">self</tspan><tspan fill="#BEBEBE">.title)</tspan></text>
-      <text x="370" y="304"><tspan fill="#FFC66D">@classmethod</tspan></text>
-      <text x="370" y="322"><tspan fill="#CC7832" font-weight="bold">def</tspan><tspan fill="#BEBEBE"> </tspan><tspan fill="#FFC66D">latest</tspan><tspan fill="#BEBEBE">(</tspan><tspan fill="#9476A5">cls</tspan><tspan fill="#BEBEBE">, limit):</tspan></text>
-      <text x="400" y="340"><tspan fill="#CC7832" font-weight="bold">return</tspan><tspan fill="#BEBEBE"> </tspan><tspan fill="#9476A5">cls</tspan><tspan fill="#BEBEBE">.objects.</tspan><tspan fill="#FFC66D">all</tspan><tspan fill="#BEBEBE">()[:limit]</tspan></text>
-      <text x="340" y="376"><tspan fill="#808080"># keywords · types · functions · self · cls · strings · numbers</tspan></text>
+      <text x="370" y="232"><tspan fill="#CC7832" font-weight="bold">def</tspan><tspan fill="#BEBEBE"> </tspan><tspan fill="#FFC66D">publish</tspan><tspan fill="#BEBEBE">(</tspan><tspan fill="#987BA8">self</tspan><tspan fill="#BEBEBE">, editor):</tspan></text>
+      <text x="400" y="250"><tspan fill="#987BA8">self</tspan><tspan fill="#BEBEBE">.status = </tspan><tspan fill="#639250">"published"</tspan></text>
+      <text x="400" y="268"><tspan fill="#CC7832" font-weight="bold">return</tspan><tspan fill="#BEBEBE"> </tspan><tspan fill="#FFC66D">len</tspan><tspan fill="#BEBEBE">(</tspan><tspan fill="#987BA8">self</tspan><tspan fill="#BEBEBE">.title)</tspan></text>
+      <text x="370" y="304"><tspan fill="#BBB529">@classmethod</tspan></text>
+      <text x="370" y="322"><tspan fill="#CC7832" font-weight="bold">def</tspan><tspan fill="#BEBEBE"> </tspan><tspan fill="#FFC66D">latest</tspan><tspan fill="#BEBEBE">(</tspan><tspan fill="#987BA8">cls</tspan><tspan fill="#BEBEBE">, limit):</tspan></text>
+      <text x="400" y="340"><tspan fill="#CC7832" font-weight="bold">return</tspan><tspan fill="#BEBEBE"> </tspan><tspan fill="#987BA8">cls</tspan><tspan fill="#BEBEBE">.objects.</tspan><tspan fill="#FFC66D">all</tspan><tspan fill="#BEBEBE">()[:limit]</tspan></text>
+      <text x="340" y="376"><tspan fill="#808080"># keywords · functions · decorators · self · cls · strings · numbers</tspan></text>
     </g>
 
     <!-- panel: panel.border, panel.background (tab bar), terminal.background (body) -->
@@ -121,7 +121,7 @@
       <text x="290" y="514"><tspan fill="#81B88B">niccolo@mac</tspan><tspan fill="#BEBEBE">:</tspan><tspan fill="#6897BB">~/blog</tspan><tspan fill="#BEBEBE">$ git status</tspan></text>
       <text x="290" y="534"><tspan fill="#BEBEBE">On branch </tspan><tspan fill="#81B88B">main</tspan></text>
       <text x="290" y="554"><tspan fill="#BEBEBE">Changes not staged for commit:</tspan></text>
-      <text x="290" y="574"><tspan fill="#CC3232">  modified:   models.py</tspan></text>
+      <text x="290" y="574"><tspan fill="#D85E5E">  modified:   models.py</tspan></text>
       <text x="290" y="594"><tspan fill="#81B88B">niccolo@mac</tspan><tspan fill="#BEBEBE">:</tspan><tspan fill="#6897BB">~/blog</tspan><tspan fill="#BEBEBE">$ python manage.py test</tspan></text>
       <text x="290" y="614"><tspan fill="#FFC66D">Ran 12 tests</tspan><tspan fill="#BEBEBE"> in 0.42s </tspan><tspan fill="#81B88B">OK</tspan></text>
       <text x="290" y="634"><tspan fill="#81B88B">niccolo@mac</tspan><tspan fill="#BEBEBE">:</tspan><tspan fill="#6897BB">~/blog</tspan><tspan fill="#BEBEBE">$ </tspan><tspan fill="#BEBEBE">▏</tspan></text>

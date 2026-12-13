@@ -13,7 +13,7 @@ A theme extension coupling the **Darcula** syntax color scheme (JetBrains' class
 
 ## Features
 
-- **Darcula syntax colors** — the recognizable palette: orange bold keywords (`#CC7832`), teal types (`#4EC9B0`), amber functions (`#FFC66D`), purple variables (`#9476a5`), green strings and blue numbers.
+- **Darcula syntax colors** — the recognizable palette: orange bold keywords (`#CC7832`), amber functions and classes (`#FFC66D`), purple `self`, `cls` and keys (`#987BA8`), olive decorators (`#BBB529`), green strings and blue numbers, with teal for Java, C# and Groovy types (`#4EC9B0`).
 - **Expanded workbench UI** — full coverage of title bar, tabs, lists, inputs, widgets, scrollbars, editor diagnostics, Git decorations and the 16 integrated-terminal ANSI colors, all harmonized with the Darcula palette rather than inheriting bare Dark+.
 
 ## Install
